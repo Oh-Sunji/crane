@@ -1,0 +1,104 @@
+{
+ "source": "Lumina SFX (https://github.com/LuminaBench/lumina-sfx)",
+ "sounds": {
+  "grab": {
+   "id": "car-handbrake-pull",
+   "credits": []
+  },
+  "page": {
+   "id": "book-page-turn",
+   "credits": [
+    {
+     "title": "Page Flip",
+     "author": "qubodup",
+     "url": "https://freesound.org/people/qubodup/sounds/442858/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    }
+   ]
+  },
+  "stamp": {
+   "id": "journal-objective-stamped-complete",
+   "credits": [
+    {
+     "title": "buchklapp",
+     "author": "opriema",
+     "url": "https://freesound.org/people/opriema/sounds/749741/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    },
+    {
+     "title": "Light Switch ON / OFF",
+     "author": "FillSoko",
+     "url": "https://freesound.org/people/FillSoko/sounds/257958/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    },
+    {
+     "title": "Page Flip",
+     "author": "qubodup",
+     "url": "https://freesound.org/people/qubodup/sounds/442858/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    }
+   ]
+  },
+  "release": {
+   "id": "hand-steadies-loose-latch",
+   "credits": [
+    {
+     "title": "door lock slide chain rattle.flac",
+     "author": "kyles",
+     "url": "https://freesound.org/people/kyles/sounds/453961/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    },
+    {
+     "title": "Leather",
+     "author": "Vendarro",
+     "url": "https://freesound.org/people/Vendarro/sounds/399540/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    }
+   ]
+  },
+  "land": {
+   "id": "ledger-snapped-shut-and-shelved",
+   "credits": [
+    {
+     "title": "Page Flip",
+     "author": "qubodup",
+     "url": "https://freesound.org/people/qubodup/sounds/442858/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    },
+    {
+     "title": "buchklapp",
+     "author": "opriema",
+     "url": "https://freesound.org/people/opriema/sounds/749741/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    },
+    {
+     "title": "piece_of_wood_thrown_or_dropped.wav",
+     "author": "vibe_crc",
+     "url": "https://freesound.org/people/vibe_crc/sounds/59319/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    }
+   ]
+  },
+  "land2": {
+   "id": "book-cover-shut",
+   "credits": [
+    {
+     "title": "buchklapp",
+     "author": "opriema",
+     "url": "https://freesound.org/people/opriema/sounds/749741/",
+     "license": "CC0-1.0",
+     "verifiedOn": "2026-11-21"
+    }
+   ]
+  }
+ }
+}
